@@ -15,9 +15,6 @@ using System.Windows.Shapes;
 
 namespace Trabajo_Programacion_3_juego_final
 {
-    /// <summary>
-    /// Lógica de interacción para MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
